@@ -15,7 +15,6 @@ I'm interested in **software architecture, developer experience, developer tooli
 
 ## Selected Work
 
-- **[Tessera](https://github.com/bryandms/tessera)** - React Native component library focused on reusable UI building blocks and a consistent development experience. [Docs](https://bryandms.github.io/tessera/)
 - **[nova.js](https://github.com/novajslabs/nova.js)** - Collection of dependency-free React hooks. I contributed `useDownload` to the project.
 - **[menu-bar-plugins](https://github.com/bryandms/menu-bar-plugins)** - Collection of macOS menu bar plugins built with JavaScript and Node.js.
 - **[dele-viaje-graphql](https://github.com/bryandms/dele-viaje-graphql)** - GraphQL API that recommends tourist sites based on user search criteria using the Euclidean distance algorithm.
